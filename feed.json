@@ -3,5 +3,6 @@
   "notice": { "id": "welcome-1", "title": "Live updates are on", "body": "New games and fixes now show up without a new download." },
   "games": [],
   "remove": [],
-  "move": {}
+  "move": {},
+  "stats": "https://aqui-a4xo.onrender.com/api/collect"
 }
